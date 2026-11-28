@@ -17,7 +17,8 @@ const UserSchema = new mongoose.Schema({
     trim: true,
     match: [/.+\@.+\..+/, "Please fill a valid email address"],
     required: "Email is required",
-    }
+    },
+ 
 });
 export default mongoose.model("Contact", UserSchema);
     

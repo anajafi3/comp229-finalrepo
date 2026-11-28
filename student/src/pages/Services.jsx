@@ -1,23 +1,28 @@
-
 function Services() {
+  const servicesList = [
+    {
+      title: "Web Design",
+      image: "/assets/images/service1.jpg",
+    },
+    {
+      title: "Data Management",
+      image: "/assets/images/service2.jpg",
+    },
+    {
+      title: "Linux Administration",
+      image: "/assets/images/service3.jpg",
+    },
+  ];
+
   return (
     <section className="services">
       <h1>Services</h1>
-
-      <div className="service">
-      <img src="/assets/images/service1.jpg" alt="Web Design" />
-        <h2>Web Design</h2>
-      </div>
-
-      <div className="service">
-        <img src="/assets/images/service2.jpg" alt="data management" />
-        <h2>data management</h2>
-      </div>
-
-      <div className="service">
-        <img src="/assets/images/service3.jpg" alt="Linux administration" />
-        <h2>Linux administration</h2>
-      </div>
+      {servicesList.map((service, index) => (
+        <div className="service" key={index}>
+          <img src={service.image} alt={service.title} />
+          <h2>{service.title}</h2>
+        </div>
+      ))}
     </section>
   );
 }

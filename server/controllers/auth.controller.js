@@ -1,6 +1,7 @@
 import User from "../models/users.model.js";
 import jwt from "jsonwebtoken";
 import { expressjwt } from "express-jwt";
+import config from "./../../config/config.js";
 
 
 const signin = async (req, res) => {
@@ -22,8 +23,8 @@ const signin = async (req, res) => {
     }
 
     const token = jwt.sign(
-      { _id: user._id },
-      "jwtsecret"
+      { _id: user._id, role: user.role },
+      config.jwtSecret
     );
 
     res.cookie("t", token);
@@ -33,7 +34,8 @@ const signin = async (req, res) => {
       user: {
         _id: user._id,
         name: user.name,
-        email: user.email
+        email: user.email,
+        role: user.role
       }
     });
 
@@ -52,7 +54,7 @@ const signout = (req, res) => {
   });
 };
 const requireSignin = expressjwt({
-  secret: "jwtsecret",
+  secret: config.jwtSecret,
   algorithms: ["HS256"],
   userProperty: "auth"
 });
@@ -66,9 +68,19 @@ const hasAuthorization = (req, res, next) => {
   next();
 };
 
+const isAdmin = (req, res, next) => {
+  if (!req.auth || req.auth.role !== "admin") {
+    return res.status(403).json({
+      error: "Admin resource! Access denied."
+    });
+  }
+  next();
+};
+
 export default {
   signin,
   signout,
   requireSignin,
-  hasAuthorization
+  hasAuthorization,
+  isAdmin
 };
