@@ -314,7 +314,7 @@ function Projects() {
             {project.image && (
               <img
                 src={project.image}
-                alt={project.title}
+                alt={project.title || "project preview"}
                 style={{ width: "200px", height: "auto" }}
               />
             )}

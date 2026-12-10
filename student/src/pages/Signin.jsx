@@ -44,7 +44,7 @@ function Signin() {
       
       
     });
-         navigate("/");
+        window.location.href = "/"; 
       }
     })
     .catch((err) => {

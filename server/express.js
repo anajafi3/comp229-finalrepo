@@ -9,8 +9,11 @@ import contactRoutes from "./routes/contact.routes.js";
 import educationRoutes from "./routes/education.routes.js";
 import projectRoutes from "./routes/project.routes.js";
 import usersRoutes from "./routes/users.routes.js";
+import path from "path";
 
 const app = express();
+const CURRENT_WORKING_DIR = process.cwd();
+app.use(express.static(path.join(CURRENT_WORKING_DIR, "dist/app")));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(bodyParser.json());

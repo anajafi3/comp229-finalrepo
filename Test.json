@@ -1,0 +1,1330 @@
+{
+    "title": "Test",
+    "selectorAttribute": "data test",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 867,
+            "height": 695,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": "student"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(7) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[7]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(7) > a"
+                ],
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 6.299999237060547,
+            "offsetX": 25.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Enter your email"
+                ]
+            ],
+            "offsetY": 23.399993896484375,
+            "offsetX": 19.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "abcd@gmail.com",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Enter your email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='password']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input[type='password']"
+                ],
+                [
+                    "aria/Enter your password"
+                ]
+            ],
+            "offsetY": 24.199981689453125,
+            "offsetX": 67.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "pass1234",
+            "selectors": [
+                [
+                    "input[type='password']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input[type='password']"
+                ],
+                [
+                    "aria/Enter your password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/Sign In[role=\"button\"]"
+                ]
+            ],
+            "offsetY": 18,
+            "offsetX": 87.79998779296875,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": "student"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(6) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[6]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(6) > a"
+                ],
+                [
+                    "aria/Contact Me"
+                ],
+                [
+                    "text/Contact Me"
+                ]
+            ],
+            "offsetY": 11.299999237060547,
+            "offsetX": 50.27496337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(5) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[5]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(5) > a"
+                ],
+                [
+                    "aria/Services"
+                ],
+                [
+                    "text/Services"
+                ]
+            ],
+            "offsetY": 8.299999237060547,
+            "offsetX": 22.07501220703125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(4) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[4]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(4) > a"
+                ],
+                [
+                    "aria/Education"
+                ],
+                [
+                    "text/Education"
+                ]
+            ],
+            "offsetY": 3.299999237060547,
+            "offsetX": 28.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(3) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[3]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(3) > a"
+                ],
+                [
+                    "aria/Projects"
+                ],
+                [
+                    "text/Projects"
+                ]
+            ],
+            "offsetY": 6.299999237060547,
+            "offsetX": 40.100006103515625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(2) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[2]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(2) > a"
+                ],
+                [
+                    "aria/About Me"
+                ],
+                [
+                    "text/About Me"
+                ]
+            ],
+            "offsetY": 9.299999237060547,
+            "offsetX": 25.024993896484375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(1) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[1]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(1) > a"
+                ],
+                [
+                    "aria/Home"
+                ],
+                [
+                    "text/Home"
+                ]
+            ],
+            "offsetY": 10.299999237060547,
+            "offsetX": 29.42498779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(1) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/div[1]/a"
+                ],
+                [
+                    "pierce/div:nth-of-type(1) > a"
+                ],
+                [
+                    "aria/Learn More About Me"
+                ],
+                [
+                    "text/Learn More About Me"
+                ]
+            ],
+            "offsetY": 25.600006103515625,
+            "offsetX": 155.46249389648438,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/about",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(2) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[2]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(2) > a"
+                ],
+                [
+                    "aria/About Me[role=\"link\"]"
+                ]
+            ],
+            "offsetY": 10.299999237060547,
+            "offsetX": 33.024993896484375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(3) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[3]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(3) > a"
+                ],
+                [
+                    "aria/Projects"
+                ],
+                [
+                    "text/Projects"
+                ]
+            ],
+            "offsetY": 6.299999237060547,
+            "offsetX": 35.100006103515625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(4) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[4]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(4) > a"
+                ],
+                [
+                    "aria/Education"
+                ],
+                [
+                    "text/Education"
+                ]
+            ],
+            "offsetY": 2.299999237060547,
+            "offsetX": 18.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(3) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[3]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(3) > a"
+                ],
+                [
+                    "aria/Projects"
+                ],
+                [
+                    "text/Projects"
+                ]
+            ],
+            "offsetY": 9.299999237060547,
+            "offsetX": 28.100006103515625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(5) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[5]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(5) > a"
+                ],
+                [
+                    "aria/Services"
+                ],
+                [
+                    "text/Services"
+                ]
+            ],
+            "offsetY": 11.299999237060547,
+            "offsetX": 24.07501220703125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(6) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[6]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(6) > a"
+                ],
+                [
+                    "aria/Contact Me"
+                ],
+                [
+                    "text/Contact Me"
+                ]
+            ],
+            "offsetY": 10.299999237060547,
+            "offsetX": 45.27496337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(5) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[5]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(5) > a"
+                ],
+                [
+                    "aria/Services"
+                ],
+                [
+                    "text/Services"
+                ]
+            ],
+            "offsetY": 9.299999237060547,
+            "offsetX": 32.07501220703125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(4) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[4]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(4) > a"
+                ],
+                [
+                    "aria/Education"
+                ],
+                [
+                    "text/Education"
+                ]
+            ],
+            "offsetY": 14.299999237060547,
+            "offsetX": 48.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(3) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[3]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(3) > a"
+                ],
+                [
+                    "aria/Projects"
+                ],
+                [
+                    "text/Projects"
+                ]
+            ],
+            "offsetY": 7.299999237060547,
+            "offsetX": 29.100006103515625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(2) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[2]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(2) > a"
+                ],
+                [
+                    "aria/About Me"
+                ],
+                [
+                    "text/About Me"
+                ]
+            ],
+            "offsetY": 12.299999237060547,
+            "offsetX": 55.024993896484375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(1) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[1]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(1) > a"
+                ],
+                [
+                    "aria/Home"
+                ],
+                [
+                    "text/Home"
+                ]
+            ],
+            "offsetY": 14.299999237060547,
+            "offsetX": 22.42498779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[7]/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/Sign Out"
+                ],
+                [
+                    "text/Sign Out"
+                ]
+            ],
+            "offsetY": 9.5,
+            "offsetX": 29.6624755859375,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(7) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[7]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(7) > a"
+                ],
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 7.299999237060547,
+            "offsetX": 35.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Enter your email"
+                ]
+            ],
+            "offsetY": 24.399993896484375,
+            "offsetX": 48.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "admin@example.com",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Enter your email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='password']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input[type='password']"
+                ],
+                [
+                    "aria/Enter your password"
+                ]
+            ],
+            "offsetY": 31.199981689453125,
+            "offsetX": 27.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "admin123",
+            "selectors": [
+                [
+                    "input[type='password']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input[type='password']"
+                ],
+                [
+                    "aria/Enter your password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/Sign In[role=\"button\"]"
+                ]
+            ],
+            "offsetY": 25,
+            "offsetX": 120.79998779296875,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(6) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[6]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(6) > a"
+                ],
+                [
+                    "aria/Contact Me"
+                ],
+                [
+                    "text/Contact Me"
+                ]
+            ],
+            "offsetY": 12.299999237060547,
+            "offsetX": 35.27496337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input:nth-of-type(1)"
+                ],
+                [
+                    "aria/First Name"
+                ]
+            ],
+            "offsetY": 16.399993896484375,
+            "offsetX": 21.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "jordan",
+            "selectors": [
+                [
+                    "input:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input:nth-of-type(1)"
+                ],
+                [
+                    "aria/First Name"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input:nth-of-type(2)"
+                ],
+                [
+                    "aria/Last Name"
+                ]
+            ],
+            "offsetY": 14.199981689453125,
+            "offsetX": 33.79998779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input:nth-of-type(1)"
+                ],
+                [
+                    "aria/First Name"
+                ],
+                [
+                    "text/jordan"
+                ]
+            ],
+            "offsetY": 19.399993896484375,
+            "offsetX": 57.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "jack",
+            "selectors": [
+                [
+                    "input:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input:nth-of-type(1)"
+                ],
+                [
+                    "aria/First Name"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input:nth-of-type(2)"
+                ],
+                [
+                    "aria/Last Name"
+                ]
+            ],
+            "offsetY": 27.199981689453125,
+            "offsetX": 46.79998779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input:nth-of-type(1)"
+                ],
+                [
+                    "aria/First Name"
+                ],
+                [
+                    "text/jack"
+                ]
+            ],
+            "offsetY": 28.399993896484375,
+            "offsetX": 42.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "jack",
+            "selectors": [
+                [
+                    "input:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input:nth-of-type(1)"
+                ],
+                [
+                    "aria/First Name"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input:nth-of-type(2)"
+                ],
+                [
+                    "aria/Last Name"
+                ]
+            ],
+            "offsetY": 30.199981689453125,
+            "offsetX": 41.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "smith",
+            "selectors": [
+                [
+                    "input:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input:nth-of-type(2)"
+                ],
+                [
+                    "aria/Last Name"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[3]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "offsetY": 25,
+            "offsetX": 50.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "jsmith@example.com",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[3]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "section button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/button"
+                ],
+                [
+                    "pierce/section button"
+                ],
+                [
+                    "aria/Add Contact"
+                ],
+                [
+                    "text/Add Contact"
+                ]
+            ],
+            "offsetY": 20.79998779296875,
+            "offsetX": 101.79998779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "section > div button:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/div/div/button[1]"
+                ],
+                [
+                    "pierce/section > div button:nth-of-type(1)"
+                ],
+                [
+                    "aria/Edit"
+                ],
+                [
+                    "text/Edit"
+                ]
+            ],
+            "offsetY": 24.600006103515625,
+            "offsetX": 122.36248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[3]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "offsetY": 24.399993896484375,
+            "offsetX": 17.36248779296875
+        },
+        {
+            "type": "change",
+            "value": "jksmith@example.com",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[3]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "form > button:nth-of-type(1)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/button[1]"
+                ],
+                [
+                    "pierce/form > button:nth-of-type(1)"
+                ],
+                [
+                    "aria/Update Contact"
+                ],
+                [
+                    "text/Update Contact"
+                ]
+            ],
+            "offsetY": 24.199981689453125,
+            "offsetX": 106.36248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "nav button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[7]/button"
+                ],
+                [
+                    "pierce/nav button"
+                ],
+                [
+                    "aria/Sign Out"
+                ],
+                [
+                    "text/Sign Out"
+                ]
+            ],
+            "offsetY": 7.5,
+            "offsetX": 31.6624755859375,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": ""
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(7) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[7]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(7) > a"
+                ],
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 2.299999237060547,
+            "offsetX": 31.86248779296875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Enter your email"
+                ]
+            ],
+            "offsetY": 27.399993896484375,
+            "offsetX": 47.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "abcd@gmail.com",
+            "selectors": [
+                [
+                    "input[type='email']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[1]"
+                ],
+                [
+                    "pierce/input[type='email']"
+                ],
+                [
+                    "aria/Enter your email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "input[type='password']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input[type='password']"
+                ],
+                [
+                    "aria/Enter your password"
+                ]
+            ],
+            "offsetY": 26.199981689453125,
+            "offsetX": 39.79998779296875
+        },
+        {
+            "type": "change",
+            "value": "pass1234",
+            "selectors": [
+                [
+                    "input[type='password']"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/input[2]"
+                ],
+                [
+                    "pierce/input[type='password']"
+                ],
+                [
+                    "aria/Enter your password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/section/form/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/Sign In[role=\"button\"]"
+                ]
+            ],
+            "offsetY": 26,
+            "offsetX": 123.79998779296875,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": "student"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(6)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[6]"
+                ],
+                [
+                    "pierce/li:nth-of-type(6)"
+                ]
+            ],
+            "offsetY": 2.299999237060547,
+            "offsetX": 27.27496337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li:nth-of-type(6) > a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[6]/a"
+                ],
+                [
+                    "pierce/li:nth-of-type(6) > a"
+                ],
+                [
+                    "aria/Contact Me"
+                ],
+                [
+                    "text/Contact Me"
+                ]
+            ],
+            "offsetY": 9.299999237060547,
+            "offsetX": 25.27496337890625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/nav/ul/li[7]/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/Sign Out"
+                ],
+                [
+                    "text/Sign Out"
+                ]
+            ],
+            "offsetY": 7.5,
+            "offsetX": 29.6624755859375,
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": ""
+                }
+            ]
+        }
+    ]
+}
